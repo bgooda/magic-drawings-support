@@ -1,22 +1,118 @@
-main{max-width:620px;padding:clamp(18px,5vw,36px);line-height:1.45}
-header{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
-.brand{gap:9px}.brand img{width:42px;border-radius:12px}
-header a{padding:10px 0;font-size:15px}
-h1{font-size:clamp(29px,6.6vw,40px);margin:22px 0 10px;text-wrap:balance}
-p{font-size:16px;margin-bottom:12px}
-ol{list-style:none;padding:0;margin:20px 0 22px}
-li{position:relative;padding-left:44px}
-li+li{margin-top:24px}
-li span{position:absolute;left:0;top:-3px;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;font-weight:850;background:#ffdb73}
-li+li span{background:#a4ecdc}
-li h2{margin:0 0 7px;font-size:20px}
-li p{font-size:15.5px}
-.button{min-height:48px;font-size:16px;padding:11px 9px;border-radius:14px}
-details{margin:1em 0;border-block:1px solid #dfe6ef;padding:4px 0}
-summary{cursor:pointer;padding:12px 0;color:#164cb4;font-weight:720;font-size:16px}
-summary:focus-visible{outline:3px solid #164cb4;outline-offset:2px}
-#feedback{scroll-margin:20px}
-#feedback h2{margin-top:20px}
-#feedback:target{outline:3px solid #ffcf52;outline-offset:8px;border-radius:6px}
-footer{margin-top:12px;gap:6px 20px}
-@media(max-width:365px){body{padding:8px}main{padding:16px}.brand img{width:34px}.brand{font-size:17px;gap:6px}li{padding-left:0}li h2{padding-left:36px}li span{width:29px;height:29px;top:-1px}}
+/* The native checkbox is a local confirmation. Google Play verifies eligibility. */
+#play-step, #feedback .store, #joined + label .after { display:none }
+#joined:checked ~ #play-step { display:block }
+#joined:checked ~ #feedback .store { display:inline-flex }
+#joined:checked + label .before { display:none }
+#joined:checked + label .after { display:inline }
+
+main {
+  display:grid;
+  grid-template-columns: auto minmax(0,1fr);
+  max-width:604px;
+  padding:clamp(20px,5vw,36px);
+  line-height:1.47;
+}
+main > * { grid-column:1/-1 }
+p { font-size:16px; margin-bottom:12px }
+strong { color:#162d50 }
+.brand { gap:10px; font-size:21px }
+.brand img { width:44px; border-radius:12px }
+nav {
+  display:flex;
+  gap:2px;
+  align-items:stretch;
+  background:#f0f5fc;
+  margin-top:13px;
+  padding:4px;
+  border-radius:16px;
+}
+nav a {
+  flex:1 0 auto;
+  font-size:15px;
+  color:#345071;
+  min-height:44px;
+  justify-content:center;
+  text-decoration:none;
+  padding-inline:5px;
+  border-radius:12px;
+}
+nav a:hover { background:#e2edfb }
+nav a[aria-current] { color:#164bb0; background:white; box-shadow:0 2px 6px #2038621c }
+h1 { font-size:clamp(29px,6.6vw,39px); margin:20px 0 10px; line-height:1.12; text-wrap:balance }
+.account { padding-inline-start:13px; border-inline-start:4px solid #ffc854; color:#2b4667; font-size:15px }
+.step { margin-top:9px }
+.step h2 { display:flex; align-items:center; gap:10px; font-size:21px; margin:0 0 10px }
+.number {
+  display:grid;
+  place-items:center;
+  flex:none;
+  width:33px;
+  height:33px;
+  border-radius:50%;
+  font-size:18px;
+  font-weight:850;
+  background:#ffdf80;
+}
+#play-step .number { background:#98ecdb }
+.step p { margin-bottom:15px }
+.button { gap:10px; font-size:17px; padding:12px 10px; min-height:50px; border-radius:14px }
+.button svg { flex:none }
+.sr { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; white-space:nowrap }
+#joined, #joined + label { grid-row:6; cursor:pointer; margin-block:18px 0 }
+#joined { grid-column:1; align-self:center; width:23px; height:23px; accent-color:#184fb9; z-index:1; margin-inline:15px 0 }
+#joined + label {
+  grid-column:1/-1;
+  background:#f5f8ff;
+  border:1.5px solid #aec5f1;
+  border-radius:15px;
+  padding:13px;
+  padding-inline-start:50px;
+  font-size:16px;
+}
+#hint { display:block; font-size:14px; color:#3e5776; margin-top:2px }
+#joined + label:hover { background:#ebf3ff; border-color:#5582d3 }
+#joined:checked + label { background:#effaf7; border-color:#63bca8 }
+#joined:checked + label strong, #joined:checked + label #hint { color:#174f46 }
+#joined:focus-visible + label, summary:focus-visible { outline:3px solid #164cb4; outline-offset:3px }
+#play-step { margin:17px 0 4px }
+aside { margin-top:23px }
+aside strong { color:#144744 }
+details { margin:18px 0 0; border-block:1px solid #dfe6ef }
+summary { color:#164cb4; font-weight:720; font-size:16px; padding:14px 0; cursor:pointer }
+details p { font-size:15px }
+#feedback { scroll-margin-block:14px; margin-top:20px }
+#feedback h2 { margin:0 0 6px; font-size:20px }
+#feedback p { margin-bottom:4px }
+#feedback:target { outline:3px solid #ffcf52; outline-offset:8px; border-radius:6px }
+.contact, footer { display:flex; flex-wrap:wrap; gap:0 18px; font-size:15px }
+.contact a, footer a { display:inline-flex; align-items:center; min-height:44px }
+footer { margin-top:13px; border-top:1px solid #dfe6ef; padding-top:16px }
+footer p { font-size:14px; margin:0 }
+[lang="ar"] { font-family:system-ui,"Geeza Pro",Tahoma,sans-serif; line-height:1.7 }
+[lang="ar"] :is(h1,h2,.brand) { letter-spacing:normal; line-height:1.34 }
+[dir="rtl"] svg { transform:scaleX(-1) }
+@media (max-width:520px) {
+  main { padding:20px 17px }
+  nav a { font-size:14px }
+}
+@media (max-width:365px) {
+  body { padding:8px }
+  main { padding:16px 14px }
+  nav a { padding-inline:3px; font-size:13px }
+  h1 { margin-top:18px }
+  .step h2 { font-size:19px }
+}
+@media (max-width:520px) and (max-height:800px) {
+  body { padding-block:8px }
+  main { padding-block:14px }
+  .brand img { width:36px; border-radius:10px }
+  nav { margin-top:9px; padding:3px }
+  h1 { font-size:28px; margin:14px 0 6px }
+  main > p { margin-bottom:9px }
+  .step { margin-top:6px }
+  .step h2 { font-size:19px; margin-bottom:6px }
+  .step p { margin-bottom:10px }
+  #joined, #joined + label { margin-top:14px }
+  #joined + label { padding-block:10px }
+  #play-step { margin-top:12px }
+}

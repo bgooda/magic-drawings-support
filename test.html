@@ -1,54 +1,73 @@
 <!doctype html>
-<html lang="de">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Magic Drawings mit der Familie testen · Android</title>
-  <meta name="description" content="Eine Einladung für Eltern. So könnt ihr die kostenlose Mal-App für Android gemeinsam ausprobieren. Anleitung auf Deutsch und Englisch.">
-  <link rel="alternate" hreflang="en" href="test-en.html">
+  <title>Magic Drawings · Join the Android beta</title>
+  <meta name="description" content="Try the free drawing app on your own or with your family.">
+  <link rel="alternate" hreflang="en" href="test.html">
+  <link rel="alternate" hreflang="de" href="test-de.html">
+  <link rel="alternate" hreflang="ar" href="test-ar.html">
+  <link rel="alternate" hreflang="fr" href="test-fr.html">
+  <link rel="alternate" hreflang="x-default" href="test.html">
   <link rel="icon" href="icon.png">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="test.css">
+  <link rel="stylesheet" href="test.css?v=beta2">
 </head>
 <body>
 <main>
   <header>
-    <div class="brand"><img src="icon.png" alt="" width="42" height="42">Magic Drawings</div>
-    <a lang="en" hreflang="en" href="test-en.html">English</a>
+    <div class="brand"><img src="icon.png" alt="" width="44" height="44"><bdi dir="ltr">Magic Drawings</bdi></div>
+    <nav aria-label="Language">
+      <a dir="ltr" lang="en" hreflang="en" href="test.html" aria-current="page">English</a>
+      <a dir="ltr" lang="de" hreflang="de" href="test-de.html">Deutsch</a>
+      <a dir="rtl" lang="ar" hreflang="ar" href="test-ar.html">العربية</a>
+      <a dir="ltr" lang="fr" hreflang="fr" href="test-fr.html">Français</a>
+    </nav>
   </header>
-  <h1>Gemeinsam die App testen</h1>
-  <p>Was wird aus eurer Zeichnung als Kuscheltier oder Puzzle? Probiert die kostenlose Android-App zusammen aus.</p>
-  <p><strong>Für Eltern und Erziehungsberechtigte</strong> · Nutze für beide Schritte dasselbe eigene Google-Konto wie im Play Store auf deinem Android-Gerät.</p>
-  <ol role="list">
-    <li>
-      <h2><span aria-hidden="true">1</span>Der Google-Gruppe beitreten</h2>
-      <p>Tippe auf „Gruppe beitreten“. Du bist sofort dabei. Nur der Gruppeninhaber sieht die Mitgliederliste und die E-Mail-Adressen. Kehre danach hierher zurück.</p>
-      <a class="button" href="https://groups.google.com/g/magic-drawings-parent-test" target="_blank" rel="noopener noreferrer">Zur Elterngruppe</a>
-    </li>
-    <li>
-      <h2><span aria-hidden="true">2</span>Bei Google Play anmelden</h2>
-      <p>Sobald Google den Test freigibt, tippe auf „Tester werden“. Erst dann zählt deine Teilnahme. Installiere anschließend die App im Play Store.</p>
-      <a class="button" href="https://play.google.com/apps/testing/app.magicdrawings.studio" target="_blank" rel="noopener noreferrer">Zum Test bei Google Play</a>
-    </li>
-  </ol>
+  <h1>Join the Android beta</h1>
+  <p>Try the free drawing app on your own or with your family.</p>
+  <p class="account">Use your Android device’s Play Store account for both steps.</p>
+  <section class="step" id="group-step">
+    <h2><span class="number">1</span> Join the Google Group</h2>
+    <p>Open <bdi dir="ltr">Magic Drawings Beta Testers</bdi>, tap <strong>Join group</strong>, then come back to this page.</p>
+    <a class="button" href="https://groups.google.com/g/magic-drawings-parent-test" target="_blank" rel="noopener noreferrer">Open Google Groups<svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4M11 2h7v7M9 11l9-9"/></svg><span class="sr">Opens in a new tab</span></a>
+  </section>
+  <input id="joined" type="checkbox" autocomplete="off" aria-controls="play-step" aria-labelledby="confirm" aria-describedby="hint">
+  <label for="joined">
+    <strong id="confirm">I’ve joined the group</strong>
+    <span id="hint" role="status"><span class="before">Check this box to show the Google Play link.</span><span class="after">The Google Play link is below.</span></span>
+  </label>
+  <section class="step" id="play-step">
+    <h2><span class="number">2</span> Sign up on Google Play</h2>
+    <p>Tap <strong>Become a tester</strong>, then follow the download link to install Magic Drawings.</p>
+    <a class="button" href="https://play.google.com/apps/testing/app.magicdrawings.studio" target="_blank" rel="noopener noreferrer">Open the Google Play test<svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4M11 2h7v7M9 11l9-9"/></svg><span class="sr">Opens in a new tab</span></a>
+  </section>
   <aside>
-    <h2>So helft ihr uns</h2>
-    <p>Bleibt bitte ab Schritt 2 mindestens <strong>14 Tage am Stück</strong> angemeldet und probiert die App an mehreren Tagen aus. Malt etwas, testet verschiedene Stile und öffnet euer Bild später wieder.</p>
+    <h2>How you can help</h2>
+    <p>Please stay enrolled on Google Play for <strong>at least 14 consecutive days</strong>. Try drawing, switching styles and reopening a saved picture on a few different days.</p>
   </aside>
   <details>
-    <summary>Der Link funktioniert noch nicht?</summary>
-    <p>Schritt 2 funktioniert erst, wenn Google den Test freigegeben hat. Öffne diese Seite später noch einmal in Chrome. Prüfe, ob in der Gruppe und bei Google Play dasselbe Konto ausgewählt ist. Nach dem Beitritt kann es etwas dauern, bis Google Play dich erkennt.</p>
-    <p>Wer schon am internen Test teilnimmt, müsste diesen zuerst verlassen. Du kannst auch einfach beim internen Test bleiben.</p>
+    <summary>Having trouble joining?</summary>
+    <p>Open this page in Chrome. Check that Google Groups and the Play Store show the same account. If you just joined the group, give Google Play a little time and try again.</p>
+    <p>Already an internal tester? You can stay in that test. To switch, leave the internal test before joining this one.</p>
   </details>
   <section id="feedback" aria-labelledby="tips">
-    <h2 id="tips">Wie hat es euch gefallen?</h2>
-    <p>Was hat Spaß gemacht? Wo war der nächste Schritt unklar? Schreib uns als Elternteil über das private Feedback auf der <a href="https://play.google.com/store/apps/details?id=app.magicdrawings.studio" rel="noreferrer">App-Seite im Play Store</a>. Falls das nicht geht, erreichst du uns <a href="mailto:gooda88@gmail.com?subject=Magic%20Drawings%20Android">per E-Mail</a>. Bitte keine Namen, Fotos, Zeichnungen oder andere Angaben zu Kindern schicken.</p>
+    <h2 id="tips">How did it go?</h2>
+    <p>What was fun? Where did you get stuck? Send feedback privately through the Play Store or by email. Please leave out names, photos, drawings and personal details about children.</p>
+    <div class="contact">
+      <a href="mailto:gooda88@gmail.com?subject=Magic%20Drawings%20Android">Email us</a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=app.magicdrawings.studio" rel="noreferrer">Give feedback on Google Play</a>
+    </div>
   </section>
-  <p>Die Teilnahme ist freiwillig. Die App zeigt Testanzeigen. Die Nutzungsstatistik ist optional. Du kannst den Test und die Gruppe jederzeit über die beiden Links oben verlassen.</p>
-  <footer><a href="privacy-de.html">Datenschutz</a><a href="index-de.html">Für Eltern</a><a lang="en" href="test-en.html#feedback">Feedback in English</a></footer>
+  <footer>
+    <p>Only the group owner can see the member list and email addresses. Taking part is voluntary. You can leave the test and the group at any time. The app uses test ads. Usage statistics are optional.</p>
+    <a href="privacy.html" hreflang="en">Privacy policy</a>
+    <a href="index.html" hreflang="en">For parents</a>
+  </footer>
 </main>
 </body>
 </html>
